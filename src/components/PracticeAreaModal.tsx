@@ -55,7 +55,7 @@ export default function PracticeAreaModal({
           />
           <div
             aria-hidden="true"
-            className="absolute inset-0 bg-gradient-to-t from-charcoal via-charcoal/55 to-obsidian/30"
+            className="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-charcoal/35 to-obsidian/10"
           />
           <button
             ref={closeButtonRef}

@@ -67,7 +67,7 @@ export default function TeamSection() {
                 />
                 <div
                   aria-hidden="true"
-                  className="pointer-events-none absolute inset-x-0 bottom-0 z-[2] h-28 bg-gradient-to-t from-charcoal via-charcoal/45 to-transparent"
+                  className="pointer-events-none absolute inset-x-0 bottom-0 z-[2] h-28 bg-gradient-to-t from-charcoal/75 via-charcoal/25 to-transparent"
                 />
               </div>
 

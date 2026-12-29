@@ -76,10 +76,10 @@ export default function PracticeAreas({ onSelectArea }: PracticeAreasProps) {
                   className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
                 />
 
-                {/* Overlay escuro em gradiente garantindo legibilidade */}
+                {/* Overlay escuro em gradiente (-20%) garantindo legibilidade e nitidez */}
                 <div
                   aria-hidden="true"
-                  className="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/65 to-obsidian/15 transition-opacity duration-500 group-hover:from-obsidian/96 group-hover:via-obsidian/70"
+                  className="absolute inset-0 bg-gradient-to-t from-obsidian/80 via-obsidian/45 to-obsidian/5 transition-opacity duration-500 group-hover:from-obsidian/76 group-hover:via-obsidian/50"
                 />
 
                 {/* Conteúdo do card */}

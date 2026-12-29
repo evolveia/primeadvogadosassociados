@@ -48,7 +48,7 @@ export default function Header() {
       className={`fixed inset-x-0 top-0 z-40 transition-all duration-500 ${
         scrolled || menuOpen
           ? 'border-b border-bronze/35 bg-obsidian/88 shadow-[0_8px_32px_rgba(0,0,0,0.65)] backdrop-blur-md'
-          : 'border-b-0 bg-gradient-to-b from-obsidian/75 via-obsidian/25 to-obsidian/0'
+          : 'border-b-0 bg-gradient-to-b from-obsidian/55 via-obsidian/10 to-obsidian/0'
       }`}
     >
       <div className="relative mx-auto flex h-20 max-w-7xl items-center justify-between gap-8 px-6 md:h-[88px] md:px-10">

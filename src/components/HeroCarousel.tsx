@@ -86,14 +86,14 @@ export default function HeroCarousel() {
         })}
       </div>
 
-      {/* Overlays escuros suavizados para preservar luminosidade + contraste de leitura */}
+      {/* Overlays escuros suavizados (-20%) para preservar luminosidade + contraste de leitura */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 z-[2] bg-gradient-to-r from-obsidian/78 via-obsidian/46 to-obsidian/15"
+        className="pointer-events-none absolute inset-0 z-[2] bg-gradient-to-r from-obsidian/58 via-obsidian/28 to-obsidian/5"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 z-[2] bg-gradient-to-t from-obsidian/88 via-obsidian/12 to-obsidian/35"
+        className="pointer-events-none absolute inset-0 z-[2] bg-gradient-to-t from-obsidian/68 via-obsidian/5 to-obsidian/18"
       />
 
       {/* Conteúdo editorial do slide */}

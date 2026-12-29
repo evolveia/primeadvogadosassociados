@@ -16,7 +16,7 @@ export default function AboutSection() {
       {/* Imagem de fundo sutil com parallax */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -inset-y-16 inset-x-0 opacity-[0.16]"
+        className="pointer-events-none absolute -inset-y-16 inset-x-0 opacity-[0.36]"
         style={{
           transform: `translate3d(0, ${transform.y}px, 0) scale(${transform.scale})`,
           willChange: 'transform',
@@ -33,7 +33,7 @@ export default function AboutSection() {
       {/* Overlays escuros */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-gradient-to-b from-obsidian-soft via-obsidian-soft/80 to-obsidian"
+        className="pointer-events-none absolute inset-0 bg-gradient-to-b from-obsidian-soft/80 via-obsidian-soft/60 to-obsidian/80"
       />
 
       <div
