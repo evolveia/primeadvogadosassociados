@@ -1,0 +1,8 @@
+{
+  "name": "Prime — Advogados Associados",
+  "description": "Advocacia estratégica em Belém, Ananindeua e em todo o Pará. Atuação em Direito Previdenciário, Trabalhista, Cível, Consumidor, Administrativo e Criminal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
