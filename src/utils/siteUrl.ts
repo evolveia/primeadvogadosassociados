@@ -1,5 +1,4 @@
-export const DEFAULT_SITE_URL =
-  'https://ais-pre-kavqdsfatmti4h7dd6bfhh-277512564730.us-west2.run.app';
+export const DEFAULT_SITE_URL = 'https://primeadvogados.vercel.app';
 
 export function normalizeSiteUrl(raw: string | undefined): string {
   const trimmed = (raw ?? '').trim().replace(/\/+$/, '');

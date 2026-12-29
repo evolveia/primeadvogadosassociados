@@ -1,11 +1,11 @@
 export const BRAND_ASSETS = {
-  logoTransparent: '/prime-logo-light.png',
-  logoDark: '/assets/aistudio/IMG_20261229_120207_3f2450f0.png',
-  monogram: '/prime-icon-light.png',
-  monogramDark: '/assets/aistudio/IMG_20261229_120046_0a264a08.png',
-  favicon: '/assets/aistudio/IMG_20261229_120046_0a264a08.png',
+  logoTransparent: '/assets/brand/logo-light.png',
+  logoDark: '/assets/brand/logo-dark.png',
+  monogram: '/assets/brand/icon-light.png',
+  monogramDark: '/assets/brand/icon-dark.png',
+  favicon: '/assets/brand/favicon.png',
   ogImage: '/og-prime-advogados.jpg',
-  institutionalBanner: '/assets/aistudio/1798556395146_916ed976.png',
+  institutionalBanner: '/assets/brand/banner-institucional.png',
 } as const;
 
 export const OFFICE_INFO = {
@@ -62,7 +62,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     title: 'Atendimento Jurídico Estratégico',
     subtitle:
       'Atuação completa, técnica e inteligente para pessoas físicas e empresas em Belém, Ananindeua e em todo o Pará.',
-    image: '/src/assets/images/hero_client_consultation_1797943702629.jpg',
+    image: '/images/hero/atendimento-estrategico.jpg',
     imageAlt:
       'Advogada realizando atendimento estratégico a uma cliente em escritório de advocacia',
     ctaLabel: 'Solicitar Atendimento',
@@ -74,7 +74,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     title: 'Direito Previdenciário e Trabalhista',
     subtitle:
       'Proteção dedicada de direitos, concessão e revisão de benefícios junto ao INSS e condução criteriosa de demandas trabalhistas.',
-    image: '/src/assets/images/area_previdenciario_1797882947999.jpg',
+    image: '/images/areas/previdenciario.jpg',
     imageAlt: 'Consulta jurídica sóbria com análise documental sobre mesa de madeira escura',
     ctaLabel: 'Conhecer Áreas de Atuação',
     ctaTarget: '#areas',
@@ -85,7 +85,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     title: 'Defesa Cível, Administrativa e Criminal',
     subtitle:
       'Rigor técnico, estratégia processual personalizada e acompanhamento próximo em cada etapa perante órgãos e tribunais.',
-    image: '/src/assets/images/hero_scales_office_wide_1797943721547.jpg',
+    image: '/images/hero/sala-executiva.jpg',
     imageAlt:
       'Mesa executiva de advocacia com notebook fechado, balança da justiça dourada, caderno e caneta diante de estante de livros jurídicos',
     ctaLabel: 'Falar com a Equipe',
@@ -96,7 +96,7 @@ export const HERO_SLIDES: HeroSlide[] = [
 export const ABOUT_SECTION = {
   eyebrow: 'O Escritório',
   title: 'Rigor técnico e proximidade em cada causa',
-  backgroundImage: '/src/assets/images/area_civel_1797882948819.jpg',
+  backgroundImage: '/images/areas/civel.jpg',
   institutionalBanner: BRAND_ASSETS.institutionalBanner,
   institutionalBannerAlt:
     'Prime — Advogados Associados, átrio arquitetônico corporativo em vidro e mármore',
@@ -151,7 +151,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
       'Revisões de benefícios e cálculo de tempo especial',
       'Benefício de Prestação Continuada (BPC/LOAS) e pensão por morte',
     ],
-    image: '/src/assets/images/area_previdenciario_1797882947999.jpg',
+    image: '/images/areas/previdenciario.jpg',
     imageAlt: 'Análise de documentos previdenciários em escritório escuro com luminária dourada',
   },
   {
@@ -167,7 +167,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
       'Consultoria trabalhista preventiva e elaboração de contratos',
       'Acompanhamento em audiências, acordos e recursos',
     ],
-    image: '/src/assets/images/area_trabalhista_1797882948233.jpg',
+    image: '/images/areas/trabalhista.jpg',
     imageAlt: 'Reunião executiva de análise contratual trabalhista ao entardecer',
   },
   {
@@ -183,7 +183,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
       'Revisão de cobranças, fraudes e litígios bancários',
       'Proteção ao consumidor em plataformas digitais e e-commerce',
     ],
-    image: '/src/assets/images/area_civel_1797882948819.jpg',
+    image: '/images/areas/civel.jpg',
     imageAlt: 'Balança da justiça em bronze sobre mesa de mármore escuro',
   },
   {
@@ -199,7 +199,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
       'Mandados de segurança e ações contra atos administrativos',
       'Direitos de servidores públicos e concursos',
     ],
-    image: '/src/assets/images/area_administrativo_1797882948833.jpg',
+    image: '/images/areas/administrativo.jpg',
     imageAlt: 'Arquitetura clássica de instituição pública iluminada em dourado à noite',
   },
   {
@@ -215,7 +215,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
       'Habeas corpus, pedidos de liberdade e medidas cautelares',
       'Elaboração de recursos e atuação em tribunais superiores',
     ],
-    image: '/src/assets/images/area_criminal_1797882948782.jpg',
+    image: '/images/areas/criminal.jpg',
     imageAlt: 'Interior solene de sala de audiência em madeira escura com feixe de luz dourada',
   },
 ];
@@ -246,7 +246,7 @@ export const TEAM_MEMBERS: LawyerProfile[] = [
     role: 'Sócia Fundadora',
     focus: 'Direito Previdenciário e Cível',
     initials: 'BA',
-    photo: '/src/assets/images/lawyer_beatriz_alencar_1798558451814.jpg',
+    photo: '/images/equipe/beatriz-alencar.jpg',
     photoAlt: 'Retrato editorial de Dra. Beatriz Monteiro Alencar, Sócia Fundadora da Prime Advogados Associados',
   },
   {
@@ -256,7 +256,7 @@ export const TEAM_MEMBERS: LawyerProfile[] = [
     role: 'Sócio Associado',
     focus: 'Direito Trabalhista e Administrativo',
     initials: 'RT',
-    photo: '/src/assets/images/lawyer_rafael_tavares_1798558451836.jpg',
+    photo: '/images/equipe/rafael-tavares.jpg',
     photoAlt: 'Retrato editorial de Dr. Rafael Nogueira Tavares, Sócio Associado da Prime Advogados Associados',
   },
   {
@@ -266,7 +266,7 @@ export const TEAM_MEMBERS: LawyerProfile[] = [
     role: 'Advogado Associado',
     focus: 'Direito Criminal e Contencioso Estratégico',
     initials: 'HD',
-    photo: '/src/assets/images/lawyer_henrique_dias_1798558456182.jpg',
+    photo: '/images/equipe/henrique-dias.jpg',
     photoAlt: 'Retrato editorial de Dr. Henrique Vasconcelos Dias, Advogado Associado da Prime Advogados Associados',
   },
 ];
